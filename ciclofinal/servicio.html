@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSupport – Servicios</title>
+   <link rel="icon" type="image/png" href="images/supor.jpg">
+  
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+ 
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="/style/styles.css">
+</head>
+<body style="background-color:#0b1a35; color:#f0f4fa;">
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark mnr-navbar">
+    <div class="container">
+      <a class="navbar-brand logo-animado" href="index.html">
+        <img src="images/suport.jpg" alt="TechSupport" height="50">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+
+          <!-- Servicios con flechita y menú desplegable -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle active" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              Servicios
+            </a>
+            <ul class="dropdown-menu bg-dark" aria-labelledby="navbarDropdown">
+              <li><a class="dropdown-item text-light" href="reparacion-pc.html">Reparación de PC</a></li>
+              <li><a class="dropdown-item text-light" href="reparacion-laptops.html">Reparación de Laptops</a></li>
+              <li><a class="dropdown-item text-light" href="mantenimiento.html">Mantenimiento Preventivo</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item"><a class="nav-link" href="promociones.html">Promociones</a></li>
+          <li class="nav-item"><a class="nav-link" href="galeria.html">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+        </ul>
+        <form class="d-flex mnr-search" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar servicios..." aria-label="Buscar">
+          <button class="btn btn-outline-info mnr-btn" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section class="hero fadeIn" style="background:#113688; padding:100px 0;">
+    <div class="container text-center">
+      <h1 class="hero__titulo mnr-lobster">Nuestros <span>Servicios Técnicos</span></h1>
+      <p class="hero__subtitulo">Soluciones integrales de soporte informático para mantener tu tecnología siempre operativa y segura.</p>
+    </div>
+  </section>
+
+  
+  <section class="seccion seccion--oscura fadeIn">
+    <div class="container">
+      <h2 class="seccion__titulo text-center">Reparación y <span>Soporte</span></h2>
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="card mnr-card zoomIn">
+            <div class="card-body">
+              <h5 class="card-title">Reparación de PC</h5>
+              <p class="card-text">Diagnóstico y reparación de hardware y software de computadoras de escritorio.</p>
+              <ul>
+                <li>Diagnóstico gratuito</li>
+                <li>Cambio de componentes</li>
+                <li>Instalación de sistemas</li>
+              </ul>
+              <a href="reparacion-pc.html" class="btn btn-outline-info mt-3">Ver más</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mnr-card zoomIn">
+            <div class="card-body">
+              <h5 class="card-title">Reparación de Laptops</h5>
+              <p class="card-text">Servicio técnico especializado para portátiles de todas las marcas.</p>
+              <ul>
+                <li>Cambio de pantallas</li>
+                <li>Reparación de bisagras</li>
+                <li>Limpieza interna</li>
+              </ul>
+              <a href="reparacion-laptops.html" class="btn btn-outline-info mt-3">Ver más</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card mnr-card zoomIn">
+            <div class="card-body">
+              <h5 class="card-title">Mantenimiento Preventivo</h5>
+              <p class="card-text">Planes periódicos para empresas y usuarios que buscan estabilidad.</p>
+              <ul>
+                <li>Limpieza interna y externa</li>
+                <li>Actualización de drivers</li>
+                <li>Reportes de estado</li>
+              </ul>
+              <a href="mantenimiento.html" class="btn btn-outline-info mt-3">Ver más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion seccion--media fadeIn">
+    <div class="container">
+      <h2 class="seccion__titulo text-center">Planes de <span>Soporte</span></h2>
+      <div class="table-responsive mt-4">
+        <table class="table table-dark table-striped text-center align-middle">
+          <thead>
+            <tr>
+              <th>Características</th>
+              <th>Básico</th>
+              <th>Estándar</th>
+              <th>Premium</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Soporte remoto</td>
+              <td>✔</td>
+              <td>✔</td>
+              <td>✔</td>
+            </tr>
+            <tr>
+              <td>Visitas técnicas</td>
+              <td>1 al mes</td>
+              <td>3 al mes</td>
+              <td>Ilimitadas</td>
+            </tr>
+            <tr>
+              <td>Tiempo de respuesta</td>
+              <td>24h</td>
+              <td>12h</td>
+              <td>4h</td>
+            </tr>
+            <tr>
+              <td>Precio</td>
+              <td>S/ 150</td>
+              <td>S/ 300</td>
+              <td>S/ 600</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer slideUp">
+    <div class="container text-center">
+      <div class="footer__logo mb-3">
+        <img src="images/logo.png" alt="TechSupport" class="logo-footer">
+      </div>
+      <p class="footer__desc">© 2026 TechSupport. Todos los derechos reservados. Diseñado por Brandon Torres Acosta</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

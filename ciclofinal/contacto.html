@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechSupport – Contacto</title>
+ <link rel="icon" type="image/png" href="images/supor.jpg">
+ 
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+  <link rel="stylesheet" href="/style/styles.css">
+</head>
+<body style="background-color:#0b1a35; color:#f0f4fa;">
+
+  
+  <nav class="navbar navbar-expand-lg navbar-dark mnr-navbar">
+    <div class="container">
+      <a class="navbar-brand logo-animado" href="index.html">
+        <img src="images/suport.jpg" alt="TechSupport" height="50">
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+          <li class="nav-item"><a class="nav-link" href="servicio.html">Servicios</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contacto.html">Contacto</a></li>
+        </ul>
+        <form class="d-flex mnr-search" role="search">
+          <input class="form-control me-2" type="search" placeholder="Buscar..." aria-label="Buscar">
+          <button class="btn btn-outline-info mnr-btn" type="submit">Buscar</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  
+  <section class="hero fadeIn" style="background:#113688; padding:80px 0;">
+    <div class="container text-center">
+      <h1 class="hero__titulo mnr-lobster">Hablemos sobre <span>tu Problema Técnico</span></h1>
+      <p class="hero__subtitulo">Cuéntanos qué está pasando con tu equipo y nuestro equipo te responderá en el menor tiempo posible.</p>
+    </div>
+  </section>
+
+  
+  <section class="seccion seccion--clara fadeIn">
+    <div class="container">
+      <div class="row">
+       
+        <div class="col-md-6">
+          <h2 class="form-contacto__titulo">Envíanos un Mensaje</h2>
+          <form>
+            <div class="mb-3">
+              <label for="nombre" class="form-label">Nombre</label>
+              <input type="text" class="form-control" id="nombre" placeholder="Nombre y apellido">
+            </div>
+            <div class="mb-3">
+              <label for="telefono" class="form-label">Teléfono</label>
+              <input type="tel" class="form-control" id="telefono" placeholder="+51 ">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label">Correo Electrónico</label>
+              <input type="email" class="form-control" id="email" placeholder="ingresar correo">
+            </div>
+            <div class="mb-3">
+              <label for="servicio" class="form-label">Tipo de Servicio</label>
+              <select class="form-select" id="servicio">
+                <option>Reparación de PC</option>
+                <option>Reparación de Laptop</option>
+                <option>Mantenimiento Preventivo</option>
+                <option>Redes e Infraestructura</option>
+                <option>Seguridad Informática</option>
+                <option>Soporte Remoto</option>
+                <option>Servicios en la Nube</option>
+                <option>Otro</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <label for="mensaje" class="form-label">Describe el problema</label>
+              <textarea class="form-control" id="mensaje" rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primario">Enviar Solicitud</button>
+          </form>
+        </div>
+
+        
+        <div class="col-md-6">
+          <h2 class="form-contacto__titulo">Contacto Directo</h2>
+          <ul class="list-unstyled">
+            <li><strong>Teléfono:</strong> <a href="https://wa.me/51951225244" target="_blank">+51 951 225 244</a></li>
+            <li><strong>Email:</strong> <a href="mailto:info@techsupport.pe">wbradontorresacosta@gmail.com</a></li>
+            <li><strong>Ubicación:</strong> Lima, Perú</li>
+          </ul>
+          <div class="mt-4">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d975.4793853210064!2d-77.02266943048157!3d-12.04919438770282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105c8b029bbb145%3A0x242fc0fb97ff8dc7!2sJir%C3%B3n%20Huanta%20565%2C%20Lima%2015001!5e0!3m2!1ses!2spe!4v1780345239599!5m2!1ses!2spe" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <footer class="footer slideUp">
+    <div class="container text-center">
+      <div class="footer__logo mb-3">
+        <img src="images/logo.png" alt="TechSupport" class="logo-footer">
+      </div>
+      <p class="footer__desc">© 2026 TechSupport. Todos los derechos reservados. Diseñado por Brandon Torres Acosta</p>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+<div class="whatsapp-bubble" id="whatsappBubble">
+  <img src="images/wass.png" alt="WhatsApp" class="whatsapp-icon">
+  <div class="whatsapp-popup" id="whatsappPopup">
+    <p>¿Necesitas ayuda? 💬</p>
+    
+    <a href="https://wa.link/j3yk32" target="_blank" class="btn btn-success">Enviar mensaje</a>
+  </div>
+</div>
+
+
+<style>
+  .whatsapp-bubble {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    width: 55px;
+    height: 55px;
+    background-color: #25d366;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease;
+    z-index: 999;
+  }
+  .whatsapp-bubble:hover { transform: scale(1.1); }
+  .whatsapp-icon { width: 30px; height: 30px; }
+  .whatsapp-popup {
+    position: absolute;
+    bottom: 65px;
+    left: 0;
+    background: #fff;
+    color: #333;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s ease;
+    width: 160px;
+    text-align: center;
+  }
+  .whatsapp-popup p { margin: 0 0 8px; font-size: 14px; }
+</style>
+
+
+<script>
+  const bubble = document.getElementById('whatsappBubble');
+  const popup = document.getElementById('whatsappPopup');
+
+  bubble.addEventListener('mouseenter', () => {
+    popup.style.transition = 'opacity 0.3s ease 0s, transform 0.3s ease 0s';
+    popup.style.opacity = '1';
+    popup.style.transform = 'translateY(0)';
+    popup.style.pointerEvents = 'auto';
+  });
+
+  bubble.addEventListener('mouseleave', () => {
+      popup.style.transition = 'opacity 0.3s ease 0.4s, transform 0.3s ease 0.4s';
+    popup.style.opacity = '0';
+    popup.style.transform = 'translateY(10px)';
+    popup.style.pointerEvents = 'none';
+  });
+</script>
+</body>
+</html>
